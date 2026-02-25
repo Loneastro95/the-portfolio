@@ -6,6 +6,7 @@ import Overview from './components/Overview';
 import Projects from './components/Project';
 import Experience from './components/Experience';
 import Skills from './components/Skills';
+import ChatWidget from './components/ChatWidget';
 
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState('overview');
@@ -39,7 +40,7 @@ const App: React.FC = () => {
 
         {activeTab === 'chat' && (
           <div className="max-w-4xl mx-auto h-[600px] animate-in fade-in slide-in-from-bottom-4 duration-700">
-            {/* <ChatWidget /> */}
+            <ChatWidget />
           </div>
         )}
       </main>

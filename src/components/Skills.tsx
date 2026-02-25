@@ -40,7 +40,7 @@ const Skills: React.FC = () => {
                 itemStyle={{ color: "#818cf8", fontWeight: "bold" }}
               />
               <Bar dataKey="level" radius={[6, 6, 0, 0]}>
-                {SKILLS.map((entry, index) => (
+                {SKILLS.map((_, index) => (
                   <Cell
                     key={`cell-${index}`}
                     fill={index % 2 === 0 ? "#6366f1" : "#8b5cf6"}
